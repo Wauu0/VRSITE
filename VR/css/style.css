@@ -1,0 +1,554 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Chakra Petch";
+    color: white;
+    
+}
+img {
+  pointer-events: none; 
+  user-select: none;
+}
+body {
+  user-select: none;
+  -webkit-user-select: none; 
+  -moz-user-select: none; 
+  -ms-user-select: none; 
+}
+
+.container {
+    width: 1450px;
+    margin: 0 auto;
+}
+
+:root {
+    --linear: linear-gradient(#0CBAF1, #E95CE9);
+    --purple10: #CA6AEB;
+    --blue10: #19B5F1;
+    --success: #00C566;
+    --error: #FF4747;
+    --warning: #FACC15;
+    --black100: #18181B;
+    --black50: #252532;
+    --grey1: #B0B0B2;
+    --grey2: #D1D1D1;
+}
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    flex-direction: row;
+    align-items: center;
+    padding: 25px;
+    cursor: pointer;
+
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+body {
+    background-color: var(--black100);
+}
+.logo {
+    align-self: center;
+    display: flex;
+}
+.logo span{
+    margin-top: 3px;
+    padding: 4px;
+}
+.contacts button{
+    cursor: pointer;
+    height: 52px;
+    width: 126px;
+    text-decoration: none;
+    background-color: var(--black100);
+    color: white;
+    border: 1px solid var(--purple10);
+}
+.vr {
+    padding: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.leftSide {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 600px;
+}
+.leftSide h1 {
+    font-size: 60px;
+}
+.leftSide span{
+    color: var(--grey1);
+}
+.rowLeftSide {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+
+}
+.discover {
+    height: 50px;
+    width: 206px;
+    background: linear-gradient(to right,#0CBAF1, #E95CE9);
+}
+.clients {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 1450px;
+    background-color: var(--black50);
+    height: 357px;
+    align-items: center;
+}
+.card {
+    width: 350px;
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.card img{
+    height: 60px;
+    width: 60px;
+}
+.card span {
+    font-size: 23px;
+}
+.card p{
+    color: var(--grey1);
+}
+.infoUs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+}
+.rightSide {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    gap: 20px;
+}
+.rightSide h1 {
+    font-size: 60px;
+}
+.rightSide p{
+    color: var(--grey1);
+}
+
+.rowRightSide {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.title {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #0CBAF1, #E95CE9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.leftSideService {
+    display: flex;
+    flex-direction: column;
+}
+.rightSideService {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+}
+.topSide {
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 150px;
+    margin-top: 150px;
+}
+.bottomCards {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+
+}
+.service {
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+.cardService {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    height: 300px;
+    align-items: flex-start;
+    justify-content: center;
+    background: var(--black50);
+    padding: 48px;
+    gap: 20px;
+    border: 1px solid var(--grey1);
+}
+.cardService img {
+    height: 50px;
+    width: 50px;
+}
+.leftServiceCards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+.centreServiceCards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 60px;
+}
+.rightServiceCards {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 120px;
+}
+p {
+    color: var(--grey1);
+}
+.whyChoose {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 150px;
+    margin-top: 150px;
+}
+.leftSideChoose {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+.us {
+    width: 125px;
+}
+.spoiler1 {
+    display: none;
+    color: var(--grey1);
+}
+.spoiler2 {
+    display: none;
+    color: var(--grey1);
+}
+.spoiler3 {
+    display: none;
+    color: var(--grey1);
+}
+.howToGet {
+    margin-top: 150px;
+    margin-bottom: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 75px;
+    align-items: center;
+}
+.imgContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.price {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 50px;
+}
+.priceCards {
+    background-color: var(--black50);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 30px;
+    border: 1px solid var(--grey1);
+    width: 100%;
+}
+.priceCards div{
+    display: flex;
+    gap: 20px;
+    justify-content: start;
+    align-items: start;
+}
+.rightSidePrice {
+    display: flex;
+    flex-direction: column;
+}
+.priceCards p{
+    width: 600px;
+}
+.fullPrice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 250px;
+    border: 1px solid var(--blue10);
+    background-color: var(--black100);
+    padding: 10px;
+}
+.partners {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+}
+.articles {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px; /* Отступ между элементами */
+  max-width: 800px; /* Ограничение ширины контейнера */
+  margin: 0 auto; /* Центрирование */
+}
+
+.item {
+  position: relative; /* Для позиционирования текста поверх картинки */
+  width: 100%;
+  overflow: hidden; /* Обрезает картинку, если она выходит за рамки */
+  border-radius: 12px; /* Опционально: скругление углов */
+}
+
+.item img {
+  height: 400px; /* Картинка занимает всю ширину контейнера */ /* Сохраняет пропорции */
+  display: block; /* Убирает лишние отступы */
+  object-fit: cover; /* Заполняет контейнер, обрезая лишнее */
+}
+
+.item span {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  z-index: 2; /* Текст поверх картинки */
+  color: white; /* Цвет текста */
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Читаемость на любом фоне */
+  max-width: 80%; /* Чтобы текст не выходил за границы картинки */
+}
+
+.allArticles {
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+  color: #00C566; /* Цвет кнопки SEE ALL */
+  font-weight: bold;
+  padding: 10px 0;
+}
+button {
+    text-decoration: none;
+    background-color: #00c56600;
+    border: 0px;
+    cursor: pointer;
+}
+.item button{
+    position: absolute;
+  top: 70%;
+  left: 20px;
+  transform: translateY(-50%);
+  z-index: 2; /* Текст поверх картинки */
+  color: white; /* Цвет текста */
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Читаемость на любом фоне */
+  max-width: 80%; /* Чтобы текст не выходил за границы картинки */
+}
+
+.subscribe {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    background: linear-gradient(to right, #0CBAF1, #E95CE9);
+    align-items: center;
+    padding: 16px;
+    height: 200px;
+    gap: 15%;
+    border-radius: 10px;
+}
+.subscribeLeftSide span{
+    font-size: 40px;
+}
+.form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.19);
+    padding: 16px;
+    border-radius: 10px;
+}
+.form input{
+    border: none;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0);
+
+}
+.form input:focus {
+    outline: none;
+}
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 150px;
+}
+.col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+.col span:first-of-type{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footer1rd {
+    display: flex;
+
+}
+.vrn {
+    margin-top:-5px;
+}
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 150px;
+    gap: 50px;
+}
+.about h1 {
+    font-size: 75px;
+}
+.src span:first-of-type{
+    color: var(--grey1);
+}
+.src {
+    font-size: 20px;
+}
+.aboutDes {
+    display: flex;
+    margin-top: 150px;
+    justify-content: space-between;
+}
+.leftSideAbout {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 50%;
+}
+.h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+.whyChooseUs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 150px;
+}
+.team {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 150px;
+    cursor: pointer;
+}
+.teamCard {
+    background-image: url(/images/Image\ \(1\).png);
+    height: 400px;
+    width: 325px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 50px;
+    
+}
+.rowCon {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    align-items: center;
+    width: 100%;
+}
+.teamImg {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+}
+
+.rowCon button {
+    padding: 10px;
+    border: 1px solid var(--purple10);
+}
+.ourTrusted {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+}
+.questions {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.questions div{
+    display: flex;
+    align-items: center;
+    background-color: var(--black50);
+    width: 75%;
+    padding: 15px;
+    border: 1px solid var(--purple10);
+    flex-direction: column;
+    transition: all 2s;
+}
+.questions div span{
+    font-size: 20px;
+}
+.in {
+    display: none;
+}
+.hover {
+    transition: all 1s ease;
+}
+.hover:hover {
+    background: linear-gradient(transparent);
+    border: 1px solid var(--purple10);
+}
